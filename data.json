@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 04:02:21 GMT+8",
+ "generated_at": "2026-12-11 04:34:49 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [],
  "indices": [
@@ -79,33 +79,33 @@
    "name": "道琼斯",
    "group": "欧美",
    "code": "DJIA",
-   "price": 49321.6,
-   "pct": -2.79,
-   "change": -1413.57
+   "price": 49275.31,
+   "pct": -2.88,
+   "change": -1459.86
   },
   {
    "name": "纳斯达克100",
    "group": "欧美",
    "code": "NDX",
-   "price": 23400.14,
-   "pct": -2.76,
-   "change": -663.24
+   "price": 23423.38,
+   "pct": -2.66,
+   "change": -640.0
   },
   {
    "name": "标普500",
    "group": "欧美",
    "code": "SPX",
-   "price": 7068.38,
-   "pct": -2.61,
-   "change": -189.69
+   "price": 7069.46,
+   "pct": -2.6,
+   "change": -188.61
   },
   {
    "name": "美元指数",
    "group": "欧美",
    "code": "UDI",
-   "price": 105.68,
-   "pct": 1.07,
-   "change": 1.12
+   "price": 105.69,
+   "pct": 1.08,
+   "change": 1.13
   }
  ],
  "breadth": {
@@ -749,5 +749,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 112.1
+ "elapsed": 108.4
 }
