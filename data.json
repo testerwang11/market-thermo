@@ -1,8 +1,7 @@
 {
- "generated_at": "2026-12-18 18:44:25 GMT+8",
+ "generated_at": "2026-12-18 18:56:31 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [
-  "快照有 1 页拉取失败，统计口径会偏小",
   "行业资金流失败: Expecting value: line 1 column 1 (char 0)",
   "ETF 资金流获取失败: Expecting value: line 1 column 1 (char 0)"
  ],
@@ -536,5 +535,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 140.4
+ "elapsed": 149.2
 }
