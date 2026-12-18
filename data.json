@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:59:21 GMT+8",
+ "generated_at": "2026-12-18 15:50:48 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [
   "行业资金流失败: Expecting value: line 1 column 1 (char 0)",
@@ -10,57 +10,57 @@
    "name": "上证指数",
    "group": "A股",
    "code": "000001",
-   "price": 3616.69,
-   "pct": 0.02,
-   "change": 0.65
+   "price": 3619.74,
+   "pct": 0.1,
+   "change": 3.7
   },
   {
    "name": "深证成指",
    "group": "A股",
    "code": "399001",
-   "price": 10723.91,
-   "pct": -0.83,
-   "change": -89.32
+   "price": 10722.55,
+   "pct": -0.84,
+   "change": -90.68
   },
   {
    "name": "创业板指",
    "group": "A股",
    "code": "399006",
-   "price": 2336.46,
-   "pct": -1.27,
-   "change": -30.01
+   "price": 2338.39,
+   "pct": -1.19,
+   "change": -28.08
   },
   {
    "name": "科创50",
    "group": "A股",
    "code": "000688",
-   "price": 1341.27,
-   "pct": 0.09,
-   "change": 1.15
+   "price": 1343.9,
+   "pct": 0.28,
+   "change": 3.78
   },
   {
    "name": "北证50",
    "group": "A股",
    "code": "899050",
-   "price": 814.17,
-   "pct": -1.82,
-   "change": -15.09
+   "price": 813.68,
+   "pct": -1.88,
+   "change": -15.58
   },
   {
    "name": "恒生指数",
    "group": "亚太",
    "code": "HSI",
-   "price": 21970.59,
-   "pct": 0.45,
-   "change": 97.92
+   "price": 21956.31,
+   "pct": 0.38,
+   "change": 83.64
   },
   {
    "name": "国企指数",
    "group": "亚太",
    "code": "HSCEI",
-   "price": 7498.91,
-   "pct": 0.35,
-   "change": 26.17
+   "price": 7494.85,
+   "pct": 0.3,
+   "change": 22.11
   },
   {
    "name": "日经225",
@@ -106,147 +106,147 @@
    "name": "美元指数",
    "group": "欧美",
    "code": "UDI",
-   "price": 105.91,
-   "pct": -0.15,
-   "change": -0.16
+   "price": 106.07,
+   "pct": 0.0,
+   "change": 0.0
   }
  ],
  "breadth": {
-  "width": 69.6,
+  "width": 57.8,
   "trend": "尾部领涨",
   "note": "微盘股在冲，注意投机情绪",
   "grid": [
    {
     "g": 1,
     "n": 39,
-    "pct_above": 94.9,
-    "avg_amt": 1.32
+    "pct_above": 97.4,
+    "avg_amt": 1.57
    },
    {
     "g": 2,
     "n": 39,
-    "pct_above": 92.3,
-    "avg_amt": 2.31
+    "pct_above": 94.9,
+    "avg_amt": 2.53
    },
    {
     "g": 3,
     "n": 39,
-    "pct_above": 89.7,
-    "avg_amt": 3.02
+    "pct_above": 92.3,
+    "avg_amt": 3.23
    },
    {
     "g": 4,
     "n": 39,
-    "pct_above": 89.7,
-    "avg_amt": 3.88
+    "pct_above": 74.4,
+    "avg_amt": 4.04
    },
    {
     "g": 5,
     "n": 39,
-    "pct_above": 82.1,
-    "avg_amt": 4.55
+    "pct_above": 69.2,
+    "avg_amt": 4.69
    },
    {
     "g": 6,
     "n": 39,
-    "pct_above": 87.2,
-    "avg_amt": 5.16
+    "pct_above": 82.1,
+    "avg_amt": 5.3
    },
    {
     "g": 7,
     "n": 39,
-    "pct_above": 71.8,
-    "avg_amt": 5.86
+    "pct_above": 51.3,
+    "avg_amt": 5.94
    },
    {
     "g": 8,
     "n": 39,
-    "pct_above": 74.4,
-    "avg_amt": 6.54
+    "pct_above": 48.7,
+    "avg_amt": 6.61
    },
    {
     "g": 9,
     "n": 39,
-    "pct_above": 53.8,
-    "avg_amt": 7.3
+    "pct_above": 48.7,
+    "avg_amt": 7.35
    },
    {
     "g": 10,
     "n": 39,
-    "pct_above": 59.0,
-    "avg_amt": 7.87
+    "pct_above": 56.4,
+    "avg_amt": 7.84
    },
    {
     "g": 11,
     "n": 39,
-    "pct_above": 59.0,
-    "avg_amt": 8.47
+    "pct_above": 51.3,
+    "avg_amt": 8.5
    },
    {
     "g": 12,
     "n": 39,
-    "pct_above": 64.1,
-    "avg_amt": 9.35
+    "pct_above": 46.2,
+    "avg_amt": 9.39
    },
    {
     "g": 13,
     "n": 39,
-    "pct_above": 59.0,
-    "avg_amt": 10.31
+    "pct_above": 51.3,
+    "avg_amt": 10.34
    },
    {
     "g": 14,
     "n": 39,
-    "pct_above": 61.5,
-    "avg_amt": 11.76
+    "pct_above": 46.2,
+    "avg_amt": 11.69
    },
    {
     "g": 15,
     "n": 39,
-    "pct_above": 69.2,
-    "avg_amt": 13.17
+    "pct_above": 48.7,
+    "avg_amt": 13.22
    },
    {
     "g": 16,
     "n": 39,
-    "pct_above": 59.0,
-    "avg_amt": 14.95
+    "pct_above": 48.7,
+    "avg_amt": 14.93
    },
    {
     "g": 17,
     "n": 39,
-    "pct_above": 53.8,
-    "avg_amt": 17.51
+    "pct_above": 38.5,
+    "avg_amt": 17.35
    },
    {
     "g": 18,
     "n": 39,
-    "pct_above": 56.4,
-    "avg_amt": 20.91
+    "pct_above": 35.9,
+    "avg_amt": 20.88
    },
    {
     "g": 19,
     "n": 39,
-    "pct_above": 59.0,
-    "avg_amt": 27.0
+    "pct_above": 35.9,
+    "avg_amt": 26.92
    },
    {
     "g": 20,
     "n": 58,
-    "pct_above": 60.3,
-    "avg_amt": 56.04
+    "pct_above": 44.8,
+    "avg_amt": 55.72
    }
   ],
   "sample": 799,
-  "head_pct": 58.6,
-  "tail_pct": 92.3,
+  "head_pct": 38.9,
+  "tail_pct": 94.9,
   "scope": "成交额Top800"
  },
  "liquidity": {
-  "top_ratio": 42.1,
+  "top_ratio": 42.3,
   "hhi": 0.0013,
-  "gini": 0.6896,
-  "risk": 56.0,
+  "gini": 0.6909,
+  "risk": 56.2,
   "level": "中风险",
   "note": "资金中度集中，赚钱效应收敛，控制追高",
   "sample": 5218,
@@ -264,53 +264,53 @@
   "n": 4493
  },
  "sector": null,
- "volume_ratio": 0.789,
+ "volume_ratio": 0.857,
  "emotion": {
-  "score": 55.4,
+  "score": 54.3,
   "level": "中性",
   "note": "情绪中性，跟随主线即可",
   "parts": {
-   "advance": 31.5,
-   "ma_breadth": 69.6,
-   "limit_net": 86.7,
-   "volume": 38.0,
+   "advance": 30.4,
+   "ma_breadth": 57.8,
+   "limit_net": 85.1,
+   "volume": 55.0,
    "margin": 55.0
   },
   "why": {
-   "advance": "上涨家数占比 31.5%",
-   "ma_breadth": "站上20日均线 69.6%",
-   "limit_net": "涨停 57 / 跌停 24",
-   "volume": "沪市量能比 0.79（相对20日均值）",
+   "advance": "上涨家数占比 30.4%",
+   "ma_breadth": "站上20日均线 57.8%",
+   "limit_net": "涨停 57 / 跌停 25",
+   "volume": "沪市量能比 0.86（相对20日均值）",
    "margin": "两融10日变动 -0.16%"
   },
   "bands": {
    "hot": 70.0,
    "cold": 30.0
   },
-  "up": 1644,
-  "down": 3351,
-  "flat": 223,
+  "up": 1585,
+  "down": 3422,
+  "flat": 212,
   "limit_up": 57,
-  "limit_down": 24
+  "limit_down": 25
  },
  "flow": {
-  "main_net": -365.7,
-  "xlarge_net": -161.8,
-  "large_net": -203.9,
-  "mid_net": 74.3,
-  "small_net": 291.3,
-  "main_pct": -2.77,
+  "main_net": -347.8,
+  "xlarge_net": -146.6,
+  "large_net": -201.2,
+  "mid_net": 64.0,
+  "small_net": 283.8,
+  "main_pct": -2.58,
   "main_in": false,
   "retail_in": true
  },
  "breadth_count": {
-  "up": 1644,
-  "down": 3351,
-  "flat": 223,
+  "up": 1585,
+  "down": 3422,
+  "flat": 212,
   "limit_up": 57,
-  "limit_down": 24,
-  "advance_pct": 31.5,
-  "limit_net": 33
+  "limit_down": 25,
+  "advance_pct": 30.4,
+  "limit_net": 32
  },
  "futures_basis": {
   "items": [
@@ -355,11 +355,12 @@
  "etf_flow": null,
  "capital_read": {
   "regime": "诱多派发",
-  "confidence": 73,
+  "confidence": 82,
   "evidence": [
-   "上证 +0.02%（≥-0.30% 红或平，指数不弱）",
-   "主力净流出 -365.7亿（<-50亿）",
-   "小单净流入 +291.3亿（>+30亿，散户净买入/接盘）",
+   "上证 +0.10%（≥-0.30% 红或平，指数不弱）",
+   "成交额宽度 57.8%（未>60%，个股分化未普涨）",
+   "主力净流出 -347.8亿（<-50亿）",
+   "小单净流入 +283.8亿（>+30亿，散户净买入/接盘）",
    "涨停 57家（≥50家，高涨停数下炸板风险上升）",
    "期指贴水 -2.21%（<-0.30%，主力后市谨慎）"
   ],
@@ -374,8 +375,8 @@
    "量价背离时要舍得卖，不恋战"
   ],
   "scores": {
-   "共振拉升": 35,
-   "诱多派发": 73,
+   "共振拉升": 19,
+   "诱多派发": 82,
    "出货撤退": 48,
    "洗盘震仓": 50,
    "吸筹布局": 12,
@@ -384,13 +385,13 @@
  },
  "judgement": {
   "posture": "中性应对、不追不慌",
-  "summary": "情绪中性(55)、流动性中风险(56)、尾部领涨(宽度70)：当前中性应对、不追不慌；仓位中性，维持仓位，风格小微盘/题材活跃（不追），节奏缩量观望，等方向。以上为数据框架，非投资建议。",
+  "summary": "情绪中性(54)、流动性中风险(56)、尾部领涨(宽度58)：当前中性应对、不追不慌；仓位中性，维持仓位，风格小微盘/题材活跃（不追），节奏持有观察，等信号。以上为数据框架，非投资建议。",
   "position": {
    "label": "中性，维持仓位",
    "score": 42,
    "advice": "维持现有仓位，跟随主线即可。",
    "evidence": [
-    "情绪中性 55",
+    "情绪中性 54",
     "流动性中风险 56 → 控制追高",
     "杠杆平稳(10日 -0.16%)"
    ]
@@ -399,15 +400,15 @@
    "label": "小微盘/题材活跃（不追）",
    "advice": "题材热闹但持续性差，长线账户不追、只看核心。",
    "evidence": [
-    "尾部 92% 强于头部 59% → 微盘在冲，投机性高",
+    "尾部 95% 强于头部 39% → 微盘在冲，投机性高",
     "资金集中度 42% 偏高 → 抱团核心，宜跟随头部"
    ]
   },
   "timing": {
-   "label": "缩量观望，等方向",
-   "advice": "缩量无方向，观望为主。",
+   "label": "持有观察，等信号",
+   "advice": "无明确信号，持有等待。",
    "evidence": [
-    "沪市量能比 0.79 < 0.85 → 缩量"
+    "量能比 0.86 中性"
    ]
   },
   "mainline": {
@@ -420,14 +421,14 @@
  },
  "next_day": {
   "regime": "诱多派发",
-  "confidence": 73,
+  "confidence": 82,
   "tone": "不追高，冲高减",
   "position_cap": {
    "label": "5 成以内",
    "score": 5,
    "evidence": [
-    "今日 regime「诱多派发」（置信 73%）→ 基准上限 5 成",
-    "情绪 55分、流动性风险 56分，均未触发调整"
+    "今日 regime「诱多派发」（置信 82%）→ 基准上限 5 成",
+    "情绪 54分、流动性风险 56分，均未触发调整"
    ]
   },
   "hold": [
@@ -439,7 +440,7 @@
   "confirms": [
    {
     "metric": "主力资金",
-    "anchor": "今日主力净流入 -365.7亿",
+    "anchor": "今日主力净流入 -347.8亿",
     "good": "明日盘中主力资金净流入转正（>0亿）",
     "then_good": "派发压力缓解，可按计划小仓试错",
     "then_bad": "维持减仓基调，反弹以减为主",
@@ -447,7 +448,7 @@
    },
    {
     "metric": "量能",
-    "anchor": "今日量能比 0.79",
+    "anchor": "今日量能比 0.86",
     "good": "明日同期量能比 ≥1.20（放量）",
     "then_good": "放量方向即真方向，可跟随",
     "then_bad": "缩量则任何方向都缺确认，宁可不动",
@@ -471,7 +472,7 @@
    },
    {
     "metric": "成交额宽度",
-    "anchor": "今日成交额宽度 69.6%",
+    "anchor": "今日成交额宽度 57.8%",
     "good": "明日成交额宽度回到 60% 以上",
     "then_good": "普涨格局，可提升仓位",
     "then_bad": "宽度继续低于 40%＝分化加剧，只做头部",
@@ -534,5 +535,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 132.4
+ "elapsed": 127.5
 }
