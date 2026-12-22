@@ -1,1 +1,1 @@
-window.THERMO_TIMELINE = {"date": "2026-12-21", "segments": [{"s": "14:00", "e": "15:00", "regime": "诱多派发", "confidence": 68}]};
+window.THERMO_TIMELINE = {"date": "2026-12-22", "segments": [{"s": "13:39", "e": "13:39", "regime": "出货撤退", "confidence": 64}]};
