@@ -1,8 +1,7 @@
 {
- "generated_at": "2026-12-29 19:58:29 GMT+8",
+ "generated_at": "2026-12-29 20:57:37 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [
-  "快照有 1 页拉取失败，统计口径会偏小",
   "行业资金流失败: Expecting value: line 1 column 1 (char 0)",
   "ETF 资金流获取失败: Expecting value: line 1 column 1 (char 0)"
  ],
@@ -107,9 +106,9 @@
    "name": "美元指数",
    "group": "欧美",
    "code": "UDI",
-   "price": 106.37,
-   "pct": -0.06,
-   "change": -0.06
+   "price": 106.49,
+   "pct": 0.06,
+   "change": 0.06
   }
  ],
  "breadth": {
@@ -244,13 +243,13 @@
   "scope": "成交额Top800"
  },
  "liquidity": {
-  "top_ratio": 41.5,
-  "hhi": 0.00124,
-  "gini": 0.6861,
-  "risk": 54.9,
+  "top_ratio": 41.8,
+  "hhi": 0.00123,
+  "gini": 0.6884,
+  "risk": 55.1,
   "level": "中风险",
   "note": "资金中度集中，赚钱效应收敛，控制追高",
-  "sample": 5116,
+  "sample": 5216,
   "top_pct": 5.0
  },
  "margin": {
@@ -267,20 +266,20 @@
  "sector": null,
  "volume_ratio": 0.896,
  "emotion": {
-  "score": 61.8,
+  "score": 61.5,
   "level": "偏热",
   "note": "情绪偏乐观，追高性价比下降",
   "parts": {
    "advance": 63.5,
    "ma_breadth": 44.5,
-   "limit_net": 99.3,
+   "limit_net": 98.1,
    "volume": 55.0,
    "margin": 35.0
   },
   "why": {
    "advance": "上涨家数占比 63.5%",
    "ma_breadth": "站上20日均线 44.5%",
-   "limit_net": "涨停 89 / 跌停 26",
+   "limit_net": "涨停 89 / 跌停 27",
    "volume": "沪市量能比 0.90（相对20日均值）",
    "margin": "两融10日变动 -1.90%"
   },
@@ -288,30 +287,30 @@
    "hot": 70.0,
    "cold": 30.0
   },
-  "up": 3248,
-  "down": 1734,
-  "flat": 136,
+  "up": 3312,
+  "down": 1765,
+  "flat": 141,
   "limit_up": 89,
-  "limit_down": 26
+  "limit_down": 27
  },
  "flow": {
-  "main_net": 83.3,
-  "xlarge_net": 81.9,
-  "large_net": 1.5,
+  "main_net": 82.7,
+  "xlarge_net": 81.8,
+  "large_net": 1.0,
   "mid_net": -95.4,
-  "small_net": 12.0,
-  "main_pct": 0.72,
+  "small_net": 12.7,
+  "main_pct": 0.71,
   "main_in": true,
   "retail_in": true
  },
  "breadth_count": {
-  "up": 3248,
-  "down": 1734,
-  "flat": 136,
+  "up": 3312,
+  "down": 1765,
+  "flat": 141,
   "limit_up": 89,
-  "limit_down": 26,
+  "limit_down": 27,
   "advance_pct": 63.5,
-  "limit_net": 63
+  "limit_net": 62
  },
  "futures_basis": {
   "items": [
@@ -440,7 +439,7 @@
   "confirms": [
    {
     "metric": "主力资金",
-    "anchor": "今日主力净流入 83.3亿",
+    "anchor": "今日主力净流入 82.7亿",
     "good": "明日盘中主力资金净流入转正（>0亿）",
     "then_good": "派发压力缓解，可按计划小仓试错",
     "then_bad": "维持减仓基调，反弹以减为主",
@@ -535,5 +534,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 156.6
+ "elapsed": 147.6
 }
