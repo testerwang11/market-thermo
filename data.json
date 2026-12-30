@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 19:30:40 GMT+8",
+ "generated_at": "2026-12-30 20:09:35 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [
   "行业资金流失败: Expecting value: line 1 column 1 (char 0)",
@@ -535,5 +535,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 112.3
+ "elapsed": 121.7
 }
