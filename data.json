@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-12-30 20:09:35 GMT+8",
+ "generated_at": "2026-12-30 20:33:14 GMT+8",
  "scope_note": "宽度为成交额Top800口径；流动性为全市场口径",
  "warnings": [
+  "快照有 2 页拉取失败，统计口径会偏小",
   "行业资金流失败: Expecting value: line 1 column 1 (char 0)",
   "ETF 资金流获取失败: Expecting value: line 1 column 1 (char 0)"
  ],
@@ -106,9 +107,9 @@
    "name": "美元指数",
    "group": "欧美",
    "code": "UDI",
-   "price": 106.91,
-   "pct": 0.11,
-   "change": 0.12
+   "price": 106.92,
+   "pct": 0.12,
+   "change": 0.13
   }
  ],
  "breadth": {
@@ -180,76 +181,76 @@
     "g": 11,
     "n": 39,
     "pct_above": 20.5,
-    "avg_amt": 7.76
+    "avg_amt": 7.77
    },
    {
     "g": 12,
     "n": 39,
-    "pct_above": 30.8,
-    "avg_amt": 8.57
+    "pct_above": 33.3,
+    "avg_amt": 8.59
    },
    {
     "g": 13,
     "n": 39,
     "pct_above": 33.3,
-    "avg_amt": 9.53
+    "avg_amt": 9.55
    },
    {
     "g": 14,
     "n": 39,
     "pct_above": 35.9,
-    "avg_amt": 10.56
+    "avg_amt": 10.58
    },
    {
     "g": 15,
     "n": 39,
     "pct_above": 25.6,
-    "avg_amt": 11.56
+    "avg_amt": 11.59
    },
    {
     "g": 16,
     "n": 39,
-    "pct_above": 38.5,
-    "avg_amt": 13.24
+    "pct_above": 35.9,
+    "avg_amt": 13.3
    },
    {
     "g": 17,
     "n": 39,
-    "pct_above": 33.3,
-    "avg_amt": 15.31
+    "pct_above": 35.9,
+    "avg_amt": 15.43
    },
    {
     "g": 18,
     "n": 39,
     "pct_above": 28.2,
-    "avg_amt": 17.71
+    "avg_amt": 17.88
    },
    {
     "g": 19,
     "n": 39,
-    "pct_above": 35.9,
-    "avg_amt": 22.64
+    "pct_above": 33.3,
+    "avg_amt": 22.95
    },
    {
     "g": 20,
     "n": 56,
     "pct_above": 17.9,
-    "avg_amt": 46.21
+    "avg_amt": 83.12
    }
   ],
   "sample": 797,
-  "head_pct": 27.3,
+  "head_pct": 26.5,
   "tail_pct": 79.5,
   "scope": "成交额Top800"
  },
  "liquidity": {
-  "top_ratio": 41.4,
-  "hhi": 0.00116,
-  "gini": 0.6809,
-  "risk": 54.1,
+  "top_ratio": 41.0,
+  "hhi": 0.00119,
+  "gini": 0.6799,
+  "risk": 54.0,
   "level": "中风险",
   "note": "资金中度集中，赚钱效应收敛，控制追高",
-  "sample": 5217,
+  "sample": 5017,
   "top_pct": 5.0
  },
  "margin": {
@@ -266,20 +267,20 @@
  "sector": null,
  "volume_ratio": 1.004,
  "emotion": {
-  "score": 37.8,
+  "score": 38.2,
   "level": "偏冷",
   "note": "情绪偏谨慎，可关注错杀",
   "parts": {
-   "advance": 25.0,
+   "advance": 25.5,
    "ma_breadth": 46.2,
-   "limit_net": 35.0,
+   "limit_net": 36.2,
    "volume": 55.0,
    "margin": 35.0
   },
   "why": {
-   "advance": "上涨家数占比 25.0%",
+   "advance": "上涨家数占比 25.5%",
    "ma_breadth": "站上20日均线 46.2%",
-   "limit_net": "涨停 55 / 跌停 77",
+   "limit_net": "涨停 55 / 跌停 75",
    "volume": "沪市量能比 1.00（相对20日均值）",
    "margin": "两融10日变动 -1.94%"
   },
@@ -287,30 +288,30 @@
    "hot": 70.0,
    "cold": 30.0
   },
-  "up": 1304,
-  "down": 3838,
-  "flat": 75,
+  "up": 1278,
+  "down": 3670,
+  "flat": 69,
   "limit_up": 55,
-  "limit_down": 77
+  "limit_down": 75
  },
  "flow": {
-  "main_net": -165.5,
-  "xlarge_net": -78.5,
-  "large_net": -86.9,
-  "mid_net": 8.1,
-  "small_net": 157.4,
-  "main_pct": -1.32,
+  "main_net": -162.7,
+  "xlarge_net": -77.6,
+  "large_net": -85.0,
+  "mid_net": 6.7,
+  "small_net": 156.0,
+  "main_pct": -1.31,
   "main_in": false,
   "retail_in": true
  },
  "breadth_count": {
-  "up": 1304,
-  "down": 3838,
-  "flat": 75,
+  "up": 1278,
+  "down": 3670,
+  "flat": 69,
   "limit_up": 55,
-  "limit_down": 77,
-  "advance_pct": 25.0,
-  "limit_net": -22
+  "limit_down": 75,
+  "advance_pct": 25.5,
+  "limit_net": -20
  },
  "futures_basis": {
   "items": [
@@ -359,8 +360,8 @@
   "evidence": [
    "上证 +0.59%（≥-0.30% 红或平，指数不弱）",
    "成交额宽度 46.2%（未>60%，个股分化未普涨）",
-   "主力净流出 -165.5亿（<-50亿）",
-   "小单净流入 +157.4亿（>+30亿，散户净买入/接盘）",
+   "主力净流出 -162.7亿（<-50亿）",
+   "小单净流入 +156.0亿（>+30亿，散户净买入/接盘）",
    "涨停 55家（≥50家，高涨停数下炸板风险上升）",
    "期指贴水 -1.40%（<-0.30%，主力后市谨慎）"
   ],
@@ -400,7 +401,7 @@
    "label": "小微盘/题材活跃（不追）",
    "advice": "题材热闹但持续性差，长线账户不追、只看核心。",
    "evidence": [
-    "尾部 80% 强于头部 27% → 微盘在冲，投机性高",
+    "尾部 80% 强于头部 26% → 微盘在冲，投机性高",
     "资金集中度 41% 偏高 → 抱团核心，宜跟随头部"
    ]
   },
@@ -440,7 +441,7 @@
   "confirms": [
    {
     "metric": "主力资金",
-    "anchor": "今日主力净流入 -165.5亿",
+    "anchor": "今日主力净流入 -162.7亿",
     "good": "明日盘中主力资金净流入转正（>0亿）",
     "then_good": "派发压力缓解，可按计划小仓试错",
     "then_bad": "维持减仓基调，反弹以减为主",
@@ -535,5 +536,5 @@
    "cls": "stale"
   }
  },
- "elapsed": 121.7
+ "elapsed": 479.7
 }
